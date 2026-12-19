@@ -190,7 +190,7 @@ modules:
     sources:
       - type: archive
         url: https://github.com/terslang/LocalTranslate/archive/refs/tags/v0.7.0.tar.gz
-        sha256: 31920b4b571a5e66c7d72e8a75d589b5fde80d918a83cf2879ba4ceb4ef6eba6
+        sha256: f45aa9ea785d69c1189d2b6cf04b0f5a39e2a8af768b91163a7fd79b705834c3
   - name: models
     buildsystem: simple
     build-commands:
