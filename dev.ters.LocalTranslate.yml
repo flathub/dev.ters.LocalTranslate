@@ -189,8 +189,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://github.com/terslang/LocalTranslate/archive/refs/tags/v0.6.0.tar.gz
-        sha256: ba10a6c930c08031af0646e3f6cd3742d2a39d72dfbdbc2666c04bf4bb6d688b
+        url: https://github.com/terslang/LocalTranslate/archive/refs/tags/v0.7.0.tar.gz
+        sha256: f45aa9ea785d69c1189d2b6cf04b0f5a39e2a8af768b91163a7fd79b705834c3
   - name: models
     buildsystem: simple
     build-commands:
